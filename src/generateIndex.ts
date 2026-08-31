@@ -80,6 +80,8 @@ export async function generateManyIndex(
       onlyFiles: true,
       unique: true,
       gitignore: false,
+      // ignore node_modules by default
+      ignore: ['**/node_modules/**'],
     })
     const result = await Promise.all(
       filePaths.map<
